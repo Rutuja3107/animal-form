@@ -1,0 +1,84 @@
+/* Minimal professional CSS for the animals app */
+
+:root {
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --danger: #dc2626;
+  --success: #16a34a;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+}
+
+header, main, footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header h1 { margin: 12px 0; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+form .row { display: flex; gap: 16px; flex-wrap: wrap; }
+form .field { flex: 1; min-width: 260px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+input[type="text"], select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+}
+textarea { min-height: 120px; }
+
+.actions { display: flex; gap: 10px; align-items: center; }
+button, .btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn.secondary { background: #6b7280; }
+.btn.danger { background: var(--danger); }
+.btn.success { background: var(--success); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.item { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: #fff; }
+.item img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.item .meta { padding: 12px; }
+.muted { color: var(--muted); font-size: 0.9em; }
+
+.filters { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.filters select { min-width: 180px; }
+
+.error { color: var(--danger); margin: 6px 0; }
+.success { color: var(--success); margin: 6px 0; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid var(--border); padding: 10px; text-align: left; }
+th { background: #f3f4f6; }
+
+footer { text-align: center; color: var(--muted); font-size: 0.9em; }
+
+
